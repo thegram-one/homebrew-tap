@@ -1,28 +1,28 @@
 class Thegram < Formula
   desc "Connect coding agents to Thegram with one API key"
   homepage "https://thegram.one"
-  version "0.4.5"
+  version "0.4.6"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.5/thegram-darwin-arm64.tar.gz"
-      sha256 "3a86fb2a8653f1c7e7afaeb6543b2641316b027e1429da818ce39d912803345a"
+      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.6/thegram-darwin-arm64.tar.gz"
+      sha256 "9f3997e28d6d2f1be67a7ac337e28bed6f8a47eede370ad9e62207eb55d6c81c"
     end
     on_intel do
-      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.5/thegram-darwin-amd64.tar.gz"
-      sha256 "e139c7f1882a6c47c2b123355696ac92ac5ae8492073b978635078c19d726a20"
+      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.6/thegram-darwin-amd64.tar.gz"
+      sha256 "a455bce297d1d1fb65c441dc0eac598b0935f0f28edf7d66f3184e53869e26f9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.5/thegram-linux-arm64.tar.gz"
-      sha256 "bbac16a951e33d944dde78191c3c0b5198debf0ff884b49f7d1c6fb6577b7907"
+      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.6/thegram-linux-arm64.tar.gz"
+      sha256 "827307cfc87787f43251777d29841b87bbcd44b1ec7bccb0c703f02f592626b8"
     end
     on_intel do
-      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.5/thegram-linux-amd64.tar.gz"
-      sha256 "af0d3128312e2d8673812e79eef01d4f73ef6af184ffb276b7d1a87fc6077dc3"
+      url "https://github.com/thegram-one/thegram-plugin-api/releases/download/cli-v0.4.6/thegram-linux-amd64.tar.gz"
+      sha256 "2d3fcee61311b8a892c470b3f7576eda31192c2e8e2f83c268f8d95e9979cef0"
     end
   end
 
